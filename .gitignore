@@ -1,10 +1,19 @@
+# Python virtual environment
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# macOS
 .DS_Store
+
+# Environment variables and secrets
 .env
-.venv/
-__pycache__/
-*.pyc
-.DS_Store
-tempCodeRunnerFile.py
+
+# Local databases and backups
+aws_monitor.db
+aws_monitor.db.backup
+
+# Generated ML model artifacts
+models/

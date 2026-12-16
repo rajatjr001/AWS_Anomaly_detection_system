@@ -68,6 +68,19 @@
    </div>
   </div>
  </section>
+ <div class="actions">
+    <label for="chartSource">Data source:</label>
+    <select id="chartSource">
+        <option value="all">All sources</option>
+        <option value="open-meteo">Open-Meteo</option>
+        <option value="mqtt">Physical sensor (MQTT)</option>
+        <option value="manual">Manual</option>
+    </select>
+</div>
+
+<div id="stream" class="muted">
+    Connecting to live stream...
+</div>
 
  <section class="section" id="readings">
   <div class="label">03 · Records</div>

@@ -1,7 +1,12 @@
-flask
-pandas
+
+Flask
 numpy
+pandas
 scikit-learn
-sqlalchemy
+SQLAlchemy
 requests
 paho-mqtt
+joblib
+gunicorn
+psycopg[binary]
+
